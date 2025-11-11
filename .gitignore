@@ -1,0 +1,20 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compilados Java
+*.class
+
+# Diretórios de build
+/out/
+/bin/
+/target/
+
+# Arquivos de log e temporários
+*.log
+*.tmp
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
